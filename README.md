@@ -20,7 +20,6 @@ To avoid confounding conversational warmth with sycophancy, this prototype prepa
 
 • README.md — Study rationale, controlled variables, and ethical scope.
 • prompts/prompt_templates.py — System prompt templates and 10 sample everyday test questions for stimulus calibration.
-• evaluation/analyze_stimuli.py — Basic Python script checking readability, word-count balance, and presence of verification cues across prompt outputs.
 
 4. Ethics & Scope Note
 
